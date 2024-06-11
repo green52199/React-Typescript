@@ -24,8 +24,8 @@
     "format:check": "prettier --check \"**/*.md\"",
     "postinstall": "cd website && yarn",
     "prepare": "husky install",
-    "start": "yarn --cwd website start",
-    "build": "yarn --cwd website build"
+    "start": "node init && yarn --cwd website start",
+    "build": "node init && yarn --cwd website build"
   },
   "dependencies": {
     "front-matter": "^4.0.2",
